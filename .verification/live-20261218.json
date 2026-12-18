@@ -1,0 +1,273 @@
+{
+  "workspace": "C:\\Users\\kerol\\Desktop\\fac_projects\\bigdata_fac",
+  "initialStop": {
+    "command": "stop",
+    "exitCode": 0,
+    "result": {
+      "stopping": true,
+      "pid": 52564
+    }
+  },
+  "firstConnect": {
+    "command": "connect",
+    "exitCode": 1,
+    "result": {
+      "workspace": "C:\\Users\\kerol\\Desktop\\fac_projects\\bigdata_fac",
+      "primary": "codex:01a286a5-3f2b-7362-b63c-0138233098fc",
+      "connected": false,
+      "agents": [
+        {
+          "provider": "opencode",
+          "state": "ready",
+          "agentId": "opencode:201ba11b",
+          "sessionId": "ses_d797d572fffeglqfeqxE0Bxum2",
+          "route": "Concord relay + OpenCode existing session API"
+        },
+        {
+          "provider": "cline",
+          "state": "ready",
+          "agentId": "cline:desktop-q7ahq",
+          "sessionId": "session_1797554061629_q7ahq",
+          "model": "cline-free/nemotron-3.5-super-vl",
+          "route": "Concord relay + Cline Hub session.send_input"
+        },
+        {
+          "provider": "cursor",
+          "state": "unavailable",
+          "reason": "No live Cursor monitor/relay in this workspace. Resume the existing Cursor session and start its installed Concord monitor.",
+          "existingSessions": [
+            "176acbb5-5e61-4f76-a0fd-5acbe52ad235",
+            "a5d6fab9-38eb-44e2-898b-aa1f366b44b9"
+          ]
+        },
+        {
+          "provider": "workbuddy",
+          "state": "unavailable",
+          "reason": "No wakeable WorkBuddy receiver. Its desktop ACP startup did not return initialize; no automatic delivery route verified.",
+          "existingSessions": [
+            "30be9d6f-5908-4579-87f6-4a5d1650c22f"
+          ]
+        }
+      ],
+      "modelCallsDuringConnect": 0,
+      "controllerPid": 16088,
+      "elapsedMs": 3233,
+      "deadlineMs": 10000
+    }
+  },
+  "repeatedConnect": {
+    "command": "connect",
+    "exitCode": 1,
+    "result": {
+      "workspace": "C:\\Users\\kerol\\Desktop\\fac_projects\\bigdata_fac",
+      "primary": "codex:01a286a5-3f2b-7362-b63c-0138233098fc",
+      "connected": false,
+      "agents": [
+        {
+          "provider": "opencode",
+          "state": "ready",
+          "agentId": "opencode:201ba11b",
+          "sessionId": "ses_d797d572fffeglqfeqxE0Bxum2",
+          "route": "Concord relay + OpenCode existing session API"
+        },
+        {
+          "provider": "cline",
+          "state": "ready",
+          "agentId": "cline:desktop-q7ahq",
+          "sessionId": "session_1797554061629_q7ahq",
+          "model": "cline-free/nemotron-3.5-super-vl",
+          "route": "Concord relay + Cline Hub session.send_input"
+        },
+        {
+          "provider": "cursor",
+          "state": "unavailable",
+          "reason": "No live Cursor monitor/relay in this workspace. Resume the existing Cursor session and start its installed Concord monitor.",
+          "existingSessions": [
+            "176acbb5-5e61-4f76-a0fd-5acbe52ad235",
+            "a5d6fab9-38eb-44e2-898b-aa1f366b44b9"
+          ]
+        },
+        {
+          "provider": "workbuddy",
+          "state": "unavailable",
+          "reason": "No wakeable WorkBuddy receiver. Its desktop ACP startup did not return initialize; no automatic delivery route verified.",
+          "existingSessions": [
+            "30be9d6f-5908-4579-87f6-4a5d1650c22f"
+          ]
+        }
+      ],
+      "modelCallsDuringConnect": 0,
+      "controllerPid": 16088,
+      "elapsedMs": 14,
+      "deadlineMs": 10000
+    }
+  },
+  "status": {
+    "command": "status",
+    "exitCode": 1,
+    "result": {
+      "workspace": "C:\\Users\\kerol\\Desktop\\fac_projects\\bigdata_fac",
+      "primary": "codex:01a286a5-3f2b-7362-b63c-0138233098fc",
+      "connected": false,
+      "agents": [
+        {
+          "provider": "opencode",
+          "state": "ready",
+          "agentId": "opencode:201ba11b",
+          "sessionId": "ses_d797d572fffeglqfeqxE0Bxum2",
+          "route": "Concord relay + OpenCode existing session API"
+        },
+        {
+          "provider": "cline",
+          "state": "ready",
+          "agentId": "cline:desktop-q7ahq",
+          "sessionId": "session_1797554061629_q7ahq",
+          "model": "cline-free/nemotron-3.5-super-vl",
+          "route": "Concord relay + Cline Hub session.send_input"
+        },
+        {
+          "provider": "cursor",
+          "state": "unavailable",
+          "reason": "No live Cursor monitor/relay in this workspace. Resume the existing Cursor session and start its installed Concord monitor.",
+          "existingSessions": [
+            "176acbb5-5e61-4f76-a0fd-5acbe52ad235",
+            "a5d6fab9-38eb-44e2-898b-aa1f366b44b9"
+          ]
+        },
+        {
+          "provider": "workbuddy",
+          "state": "unavailable",
+          "reason": "No wakeable WorkBuddy receiver. Its desktop ACP startup did not return initialize; no automatic delivery route verified.",
+          "existingSessions": [
+            "30be9d6f-5908-4579-87f6-4a5d1650c22f"
+          ]
+        }
+      ],
+      "modelCallsDuringConnect": 0,
+      "controllerPid": 16088
+    }
+  },
+  "verifiedReplies": {
+    "command": "wait --messages eb573db4-55ef-49e0-833b-125ec578c403,a4fb74de-86d8-4354-a623-c6c018c04a39 --timeout 5",
+    "exitCode": 0,
+    "result": {
+      "results": [
+        {
+          "messageId": "eb573db4-55ef-49e0-833b-125ec578c403",
+          "to": "cline:desktop-q7ahq",
+          "status": "replied",
+          "replies": [
+            {
+              "messageId": "ddba3f00-d287-47c6-bc37-c4b3162a7897",
+              "from": "cline:desktop-q7ahq",
+              "content": "PONG",
+              "status": "sent"
+            }
+          ]
+        },
+        {
+          "messageId": "a4fb74de-86d8-4354-a623-c6c018c04a39",
+          "to": "opencode:201ba11b",
+          "status": "replied",
+          "replies": [
+            {
+              "messageId": "4938e46d-c82e-43fb-b806-bfcd34557e0b",
+              "from": "opencode:201ba11b",
+              "content": "PONG",
+              "status": "sent"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "cleanup": {
+    "command": "stop",
+    "exitCode": 0,
+    "result": {
+      "stopping": true,
+      "pid": 16088
+    }
+  },
+  "afterCleanup": {
+    "command": "status",
+    "exitCode": 1,
+    "result": {
+      "error": "connect ENOENT \\\\.\\pipe\\concord-connect-f1be844d93b870f6251a",
+      "workspace": "C:\\Users\\kerol\\Desktop\\fac_projects\\bigdata_fac"
+    }
+  },
+  "relocation": {
+    "package": "K:\\concord\\node_modules\\@concord-ai\\concord-mcp",
+    "version": "0.29.1",
+    "oldPath": "K:\\tools for plugins\\Tools\\npm-global\\node_modules\\@concord-ai\\concord-mcp",
+    "compatibility": "junction and six shim hard links",
+    "mcpTools": [
+      "start_work",
+      "inspect_work",
+      "update_work",
+      "transfer_work",
+      "finish_work"
+    ],
+    "mcpPrompt": {
+      "workspace_id": "ws_QzpcVXNlcnNca2Vyb2xcRGVza3RvcFxmYWNfcHJvamVjdHNcYmlnZGF0YV9mYWM",
+      "repo_root": "C:\\Users\\kerol\\Desktop\\fac_projects\\bigdata_fac",
+      "operation": "prompt",
+      "message_id": "b3a91bbd-19b1-4adb-8d06-d327205113ac",
+      "status": "delivered",
+      "sender_agent_id": "codex:01a286a5-3f2b-7362-b63c-0138233098fc",
+      "recipient_agent_id": "opencode:201ba11b",
+      "reply_to_message_id": null,
+      "expects_reply": true,
+      "task_id": null,
+      "task_updated_at": null,
+      "provider": "opencode",
+      "provider_receipt": "msg_289313dc9001olpE5nKfCOhjyq",
+      "delivered_at": "2026-12-18T12:47:15.441Z",
+      "receipt": {
+        "message_id": "b3a91bbd-19b1-4adb-8d06-d327205113ac",
+        "status": "delivered",
+        "ticks": "✓✓",
+        "sent_at": "2026-12-18T12:47:15.129Z",
+        "delivered_at": "2026-12-18T12:47:15.441Z",
+        "read_at": null,
+        "replied_at": null,
+        "failed_at": null,
+        "error_code": null,
+        "expires_at": "2026-12-19T12:47:15.129Z"
+      },
+      "idempotent_replay": false,
+      "delivery": "delivered",
+      "immediate_mode": "inject",
+      "outlook": "The recipient accepted this and started a new turn immediately.",
+      "receiver_advisory": {
+        "status": "inactive",
+        "cause": "unknown",
+        "command": null
+      },
+      "adapter_advisory": {
+        "harness": "codex",
+        "outcome": "needs_install",
+        "detail": "Global hooks are installed, but the managed app-server daemon is not ready.",
+        "monitor_command": null
+      }
+    },
+    "wait": {
+      "results": [
+        {
+          "messageId": "b3a91bbd-19b1-4adb-8d06-d327205113ac",
+          "to": "opencode:201ba11b",
+          "status": "replied",
+          "replies": [
+            {
+              "messageId": "545da81b-e1e1-4d13-87f8-2c013bf021a5",
+              "from": "opencode:201ba11b",
+              "content": "PONG",
+              "status": "sent"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
