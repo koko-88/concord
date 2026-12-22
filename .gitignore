@@ -1,0 +1,7 @@
+# Local Concord state and session selections
+/.concord/
+/.runtime/
+
+# Installed dependencies and local tooling
+/node_modules/
+/.serena/
